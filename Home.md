@@ -17,7 +17,7 @@ each on a new line.
 Lines starting with `#` are ignored, other lines are considered as absolute paths to directories containing some plugins or features or both.
 
 Lines starting with `-` are special: they allow exclude bundles from the target.
-Such lines should contain <bundle id> and optionally a <version> separated by space, like
+Such lines should contain bundle id and optionally a version separated by space, like
 `-org.apache.ant 1.10.5.v20180808-0324`
 
 This helps to analyze "what would happen if I remove the bundle from the target platform?".

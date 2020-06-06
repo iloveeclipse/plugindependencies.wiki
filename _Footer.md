@@ -1,0 +1,1 @@
+[My other plugins](https://github.com/iloveeclipse/plugins/wiki)
